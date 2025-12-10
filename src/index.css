@@ -1,13 +1,72 @@
-body {
+/* Ensure full height layout */
+html, body, #root {
+  height: 100%;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  overflow-x: hidden;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* GLOBAL STYLES */
+body {
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #1e1e1e; /* dark background */
+  color: #ffffff; /* white text */
+}
+
+/* Ensure canvas is placed in the background */
+#tsparticles canvas {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+  color: #ffffff;
+}
+
+/* LINKS */
+a {
+  color: #ffaa00; /* orange accent */
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffcc00;
+}
+
+/* =============================== */
+/* MEDIA QUERIES FOR RESPONSIVENESS */
+@media (max-width: 768px) {
+  section {
+    padding: 30px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  img {
+    width: 80%;
+  }
+
+  .skillBlock {
+    flex-direction: column;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
 }
